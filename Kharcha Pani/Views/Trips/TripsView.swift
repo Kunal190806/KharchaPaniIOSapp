@@ -16,14 +16,7 @@ struct TripsView: View {
     
     var body: some View {
         NavigationStack {
-            ZStack {
-                LinearGradient(
-                    colors: [Color.blue.opacity(0.1), Color.purple.opacity(0.1)],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
-                .ignoresSafeArea()
-                
+            Group {
                 if trips.isEmpty {
                     VStack(spacing: 16) {
                         Image(systemName: "figure.2")
@@ -58,9 +51,7 @@ struct TripsView: View {
                             }
                         }
                         .onDelete(perform: deleteTrips)
-                        .listRowBackground(Color.clear)
                     }
-                    .scrollContentBackground(.hidden)
                 }
             }
             .navigationTitle("Squad Splits")

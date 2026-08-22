@@ -11,31 +11,25 @@ struct MainTabView: View {
                 }
                 .tag(0)
             
-            TransactionsView()
+            AnalyticsView()
                 .tabItem {
-                    Label("Transactions", systemImage: "list.bullet.rectangle.portrait.fill")
+                    Label("Insights", systemImage: "chart.bar.xaxis")
                 }
                 .tag(1)
             
-            AnalyticsView()
-                .tabItem {
-                    Label("Analytics", systemImage: "chart.bar.xaxis")
-                }
-                .tag(2)
-            
             TripsView()
                 .tabItem {
-                    Label("Squads", systemImage: "briefcase.fill")
+                    Label("Squads", systemImage: "person.3.fill")
                 }
-                .tag(3)
+                .tag(2)
             
             SettingsView()
                 .tabItem {
                     Label("Settings", systemImage: "gearshape.fill")
                 }
-                .tag(4)
+                .tag(3)
         }
-        .tint(.primary)
+        .tint(.blue)
     }
 }
 

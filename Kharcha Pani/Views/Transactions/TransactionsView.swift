@@ -46,14 +46,7 @@ struct TransactionsView: View {
     
     var body: some View {
         NavigationStack {
-            ZStack {
-                LinearGradient(
-                    colors: [Color.blue.opacity(0.15), Color.purple.opacity(0.15)],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
-                .ignoresSafeArea()
-                
+            Group {
                 if allTransactions.isEmpty {
                     VStack(spacing: 20) {
                         Image(systemName: "tray")
@@ -70,13 +63,11 @@ struct TransactionsView: View {
                 } else {
                     List {
                         ForEach(groupedTransactions, id: \.0) { group in
-                            Section(header: Text(group.0).font(.headline).foregroundColor(.primary)) {
+                            Section(header: Text(group.0)) {
                                 ForEach(group.1) { transaction in
                                     NavigationLink(destination: TransactionDetailView(transaction: transaction)) {
                                         TransactionRowView(transaction: transaction)
                                     }
-                                    .listRowBackground(Color.clear)
-                                    .listRowSeparator(.hidden)
                                 }
                                 .onDelete { indexSet in
                                     deleteTransactions(in: group.1, at: indexSet)
@@ -84,11 +75,10 @@ struct TransactionsView: View {
                             }
                         }
                     }
-                    .listStyle(.plain)
                     .searchable(text: $searchText, prompt: "Search merchants...")
                 }
             }
-            .navigationTitle("Transactions")
+            .navigationTitle("Activity")
         }
     }
     
