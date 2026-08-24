@@ -10,12 +10,8 @@ struct OnboardingView: View {
     
     var body: some View {
         ZStack {
-            LinearGradient(
-                colors: [Color.blue.opacity(0.2), Color.purple.opacity(0.3)],
-                startPoint: .topLeading,
-                endPoint: .bottomTrailing
-            )
-            .ignoresSafeArea()
+            Color(UIColor.systemBackground)
+                .ignoresSafeArea()
             
             VStack(spacing: 40) {
                 Spacer()
@@ -28,13 +24,7 @@ struct OnboardingView: View {
                     
                     Image(systemName: "indianrupeesign.circle.fill")
                         .font(.system(size: 80))
-                        .foregroundStyle(
-                            LinearGradient(
-                                colors: [.blue, .purple],
-                                startPoint: .topLeading,
-                                endPoint: .bottomTrailing
-                            )
-                        )
+                        .foregroundStyle(.blue)
                 }
                 
                 if step == 1 {
@@ -109,7 +99,7 @@ struct OnboardingView: View {
                                 .multilineTextAlignment(.center)
                         }
                         .padding(24)
-                        .background(.ultraThinMaterial)
+                        .background(Color(UIColor.secondarySystemBackground))
                         .cornerRadius(20)
                         .padding(.horizontal, 40)
                         .padding(.top, 20)
@@ -128,11 +118,8 @@ struct OnboardingView: View {
                             .foregroundColor(.white)
                             .frame(maxWidth: .infinity)
                             .frame(height: 56)
-                            .background(
-                                LinearGradient(colors: [.blue, .purple], startPoint: .leading, endPoint: .trailing)
-                            )
+                            .background(Color.blue)
                             .cornerRadius(16)
-                            .shadow(color: .purple.opacity(0.3), radius: 10, y: 5)
                     }
                     .padding(.horizontal, 40)
                     .padding(.top, 20)

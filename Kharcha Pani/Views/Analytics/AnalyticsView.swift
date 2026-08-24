@@ -110,7 +110,8 @@ struct AnalyticsView: View {
                                     Circle()
                                         .fill(Color(hex: item.category.hexColor).opacity(0.2))
                                         .frame(width: 32, height: 32)
-                                    Text(item.category.icon)
+                                    Image(systemName: item.category.icon)
+                                        .foregroundColor(Color(hex: item.category.hexColor))
                                 }
                                 
                                 Text(item.category.name)

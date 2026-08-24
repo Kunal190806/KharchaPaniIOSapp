@@ -11,7 +11,8 @@ struct TransactionRowView: View {
                     .fill(Color(hex: transaction.category?.hexColor ?? "#808080").opacity(0.2))
                     .frame(width: 44, height: 44)
                 
-                Text(transaction.category?.icon ?? "doc.text") // Should ideally use SF Symbol or Emoji
+                Image(systemName: transaction.category?.icon ?? "doc.text")
+                    .foregroundColor(Color(hex: transaction.category?.hexColor ?? "#808080"))
                     .font(.title3)
             }
             

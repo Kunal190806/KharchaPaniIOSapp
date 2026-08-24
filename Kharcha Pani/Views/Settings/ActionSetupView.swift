@@ -7,20 +7,14 @@ struct ActionSetupView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                LinearGradient(
-                    colors: [Color.blue.opacity(0.15), Color.purple.opacity(0.15)],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
-                .ignoresSafeArea()
+                Color(UIColor.systemBackground)
+                    .ignoresSafeArea()
                 
                 ScrollView {
                     VStack(spacing: 32) {
                         Image(systemName: "bolt.circle.fill")
                             .font(.system(size: 80))
-                            .foregroundStyle(
-                                LinearGradient(colors: [.yellow, .orange], startPoint: .top, endPoint: .bottom)
-                            )
+                            .foregroundStyle(.blue)
                             .padding(.top, 20)
                         
                         Text("Quick Add Expense")
@@ -53,7 +47,7 @@ struct ActionSetupView: View {
                                 .font(.subheadline)
                                 .padding()
                                 .frame(maxWidth: .infinity, alignment: .leading)
-                                .background(.ultraThinMaterial)
+                                .background(Color(UIColor.secondarySystemBackground))
                                 .cornerRadius(12)
                             }
                             
@@ -76,7 +70,7 @@ struct ActionSetupView: View {
                                 .font(.subheadline)
                                 .padding()
                                 .frame(maxWidth: .infinity, alignment: .leading)
-                                .background(.ultraThinMaterial)
+                                .background(Color(UIColor.secondarySystemBackground))
                                 .cornerRadius(12)
                             }
                         }
@@ -91,11 +85,8 @@ struct ActionSetupView: View {
                                     .foregroundColor(.white)
                                     .frame(maxWidth: .infinity)
                                     .frame(height: 56)
-                                    .background(
-                                        LinearGradient(colors: [.blue, .purple], startPoint: .leading, endPoint: .trailing)
-                                    )
+                                    .background(Color.blue)
                                     .cornerRadius(16)
-                                    .shadow(color: .purple.opacity(0.3), radius: 10, y: 5)
                             }
                             .padding(.horizontal, 40)
                             .padding(.top, 20)
