@@ -7,282 +7,361 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		04B4F0D2F38BF5F3206B4CD6 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8682C6D00B78A6B0832F15D7 /* DashboardView.swift */; };
-		075A637D265C1BE1A8A1DEAA /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED156D791C1D7FF010487087 /* Transaction.swift */; };
-		1218EAEDF9C011F360303F72 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 5354B9D32FC765F1C1B10395 /* GoogleService-Info.plist */; };
-		1542DD21ECC96006E3737C67 /* FirebaseSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B11BD37F06D3D91BFCACC3 /* FirebaseSyncManager.swift */; };
-		1D96F613F0D9905F52438816 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4DEFD746AAE7F104A6B0224 /* OnboardingView.swift */; };
-		215457A126E012F189548B57 /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03EDCD7EE877D1ED88C9436 /* Tag.swift */; };
-		22B8B13EF0089C58AE8A9EE2 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 689914AE9E889FA041EB5016 /* MainTabView.swift */; };
-		301775AA91F094E0F5B9BF4C /* CSVExportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28122D3A211F479FD132E25A /* CSVExportManager.swift */; };
-		4C2CCBD7CD4999DFF61A5E6B /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81AD8B0DF6568A8897D1BE12 /* Trip.swift */; };
-		4CE6FCEBACD73895D6FAC679 /* AppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96F358FBCF2E5D89AAB7005C /* AppIntents.swift */; };
-		4EBE49F38174DDC28E223541 /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52C01EA38DCE0AE2540366C /* TransactionRowView.swift */; };
-		51E0B5DF3DB8764E58F92BF3 /* Kharcha_PaniApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B0559408569B6DE08F4E317 /* Kharcha_PaniApp.swift */; };
-		5880BF43D97787EBF4F8D7CE /* TripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19AB63656975DC7CD4F20806 /* TripsView.swift */; };
-		5B3AB7085A509A5EABAA46BD /* AddSharedExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728E98DD69073123FA92CC11 /* AddSharedExpenseView.swift */; };
-		689EFDFFB85D558A4A4B599B /* TransactionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DE7A4BA7454C90362CCD2C /* TransactionDetailView.swift */; };
-		6A20808EA8838146356E0155 /* Person.swift in Sources */ = {isa = PBXBuildFile; fileRef = A411D6663CFB1A68D863DA72 /* Person.swift */; };
-		83B3E2C246D20608651487BD /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D271D21D6DF96D7A2FBAED /* AnalyticsView.swift */; };
-		94FA93B553CE8D3D0301E43E /* BudgetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D753E399780BFCC03C675FAD /* BudgetsView.swift */; };
-		9758CBD1303A044F00880213 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 9758CBD0303A044F00880213 /* FirebaseFirestore */; };
-		9758CBD3303A045C00880213 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 9758CBD2303A045C00880213 /* FirebaseAuth */; };
-		9D7D27FF94FC23D1FD3E958F /* ActionSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C3375590931D09C334513F4 /* ActionSetupView.swift */; };
-		A1EA0D897DE5D1949CB97026 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D498EC0B2E4B397296F81F2A /* ShareSheet.swift */; };
-		A41D665E9917BED2D5857E5B /* ExpenseCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C533F3FC9E2C9103BE4460C /* ExpenseCardView.swift */; };
-		ACABA817992E2D55DE08ADDB /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB0ABE9E4BDC755984AD13A /* TransactionsView.swift */; };
-		B138DB5FE971961B5A2025D4 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ECA2CB9320344BAFBC9CC6E /* AddExpenseView.swift */; };
-		B44253201C56FF873502B722 /* SettlementEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492F3128CAA002EE80FDCEEE /* SettlementEngine.swift */; };
-		D0853A69A8E38B2F25E3AB55 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D0A5F2FD9A29B728462FEF /* SettingsView.swift */; };
-		D4CFAC63A67EDCCE2E4AFD09 /* Budget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 803E0189C53881244D74F80E /* Budget.swift */; };
-		D9BB4ED9F774F78E14656B5D /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC96C2AAABB446283DC60DBD /* Category.swift */; };
-		EDFA4BE539B12E6D0B9F4E98 /* SharedExpense.swift in Sources */ = {isa = PBXBuildFile; fileRef = 588015EB8309C20DD6171303 /* SharedExpense.swift */; };
-		F96AA0D905134616C1CB6878 /* TripDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F36056FF4A386D38870AF6C2 /* TripDetailView.swift */; };
+		00D6F216D6E93BC5327F6F9E /* AppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 321C1B6FB9BF0F9A98A35712 /* AppIntents.swift */; };
+		01CADD001557EE5049CCA548 /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD7FF3186339CE48351C31D /* Trip.swift */; };
+		066F112AA89543B10F7C4250 /* TransactionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA35BCBCD0E0161AA670CEA7 /* TransactionDetailView.swift */; };
+		0BE54BDDEA182B46BB17C28F /* SharedExpense.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92A4DB06184D478EB9F938BF /* SharedExpense.swift */; };
+		0ECB0B8B9CFE1DBDAFB0C811 /* BudgetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E0EBB2BE4815C7213C2F7F /* BudgetsView.swift */; };
+		13224FD4AACD569025E9178B /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFD64C4A9524CC4EDECE902E /* DashboardView.swift */; };
+		21A4D8C9E53A080B4BFBAC21 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3363B95F6857E068A18D30C5 /* Transaction.swift */; };
+		23BD83D07F11808697F6C612 /* ActionSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502350637DFFFBC278207A75 /* ActionSetupView.swift */; };
+		3C49DA6332AD9901FAE66880 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8C39DA9D37E9CF85B6AA7598 /* GoogleService-Info.plist */; };
+		44C590B973C3AC24B4567908 /* AddSharedExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D349325601753820AB65962 /* AddSharedExpenseView.swift */; };
+		4913BFA1E843505B4412F40B /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B03049999AC11766424CDB1F /* AnalyticsView.swift */; };
+		4CB1261BF934B33D42CAFDC2 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1523C24E270CA1DFA67FFF44 /* AddExpenseView.swift */; };
+		57B1B7DE176AD582ABAE2D46 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A4CB87921E443C3F2E41869 /* Category.swift */; };
+		5FD3D7A218529789B629945D /* ExpenseCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5AC4A02BC991BA09A9A1CF /* ExpenseCardView.swift */; };
+		65D00B4E18B6CD542465F3FF /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = C9A0733A6A027507513B3A05 /* FirebaseFirestore */; };
+		69AD13B37BB88C86AD610D9F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D515506A85F7AB09CBCF4DF /* MainTabView.swift */; };
+		6CD4735A4A2F8E73926BB785 /* SettlementEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2A5E69506B7CA2088441972 /* SettlementEngine.swift */; };
+		6F988E732C7243016BCAD31E /* FirebaseSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47786E67A943708A5D900E9E /* FirebaseSyncManager.swift */; };
+		70ABC747A4AA59E29C0BBFB2 /* Kharcha_PaniApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2699BE6252EA44EE547D445C /* Kharcha_PaniApp.swift */; };
+		77CFA191BBC46943B78461ED /* Budget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5BE6959773E28DE27635DE /* Budget.swift */; };
+		8F1193E689E211E595EA361C /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 3B1CB0C5C224CFF6493F5B89 /* FirebaseAuth */; };
+		A0064D2BFC3BD2FD652E6ADB /* Person.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9898FAC366602341877DD56F /* Person.swift */; };
+		BBE55AB699D44F3F7EF75481 /* TripDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00370C51AF029A8318C6DEB4 /* TripDetailView.swift */; };
+		C1549C125373B9D4AE00948E /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489F6FE78130BF06951B1365 /* TransactionRowView.swift */; };
+		C569A1D343C9EF3BDB96D29D /* TripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10B3F4B5C48C905DECFB7B7 /* TripsView.swift */; };
+		CEAA5AFEA07EE25BC87F77B0 /* CSVExportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 060D6304EF0A43527D6326EF /* CSVExportManager.swift */; };
+		CF9DA7A8A3CC1516EFC96917 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 83C1BC6E552031C4A1D3FE16 /* Assets.xcassets */; };
+		D7F70146AA5E4371A9B931A8 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5239D7FDC36E8FAA361001C2 /* OnboardingView.swift */; };
+		ECBCCB32F8CE1231AE98C643 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 648D53F65DECE03202895268 /* FirebaseAnalytics */; };
+		FA38E707E829A6BB16294D9A /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F58D8CD7A3008778559CCB /* ShareSheet.swift */; };
+		FC9D133ADA99FD5B2DED17F4 /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1A10B797336E09B826FC4C /* TransactionsView.swift */; };
+		FCB791B0028ADB68DF7387CD /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D66F4E2C6145D709E14187 /* SettingsView.swift */; };
+		FEB0F67B44F955761F7BDD38 /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 085293AEF5F348176437F270 /* Tag.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		0C3375590931D09C334513F4 /* ActionSetupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ActionSetupView.swift; path = "Kharcha Pani/Views/Settings/ActionSetupView.swift"; sourceTree = "<group>"; };
-		0ECA2CB9320344BAFBC9CC6E /* AddExpenseView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AddExpenseView.swift; path = "Kharcha Pani/Views/Expense/AddExpenseView.swift"; sourceTree = "<group>"; };
-		10B11BD37F06D3D91BFCACC3 /* FirebaseSyncManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FirebaseSyncManager.swift; path = "Kharcha Pani/Models/FirebaseSyncManager.swift"; sourceTree = "<group>"; };
-		19AB63656975DC7CD4F20806 /* TripsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TripsView.swift; path = "Kharcha Pani/Views/Trips/TripsView.swift"; sourceTree = "<group>"; };
-		28122D3A211F479FD132E25A /* CSVExportManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CSVExportManager.swift; path = "Kharcha Pani/Models/CSVExportManager.swift"; sourceTree = "<group>"; };
-		39D0A5F2FD9A29B728462FEF /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = "Kharcha Pani/Views/Settings/SettingsView.swift"; sourceTree = "<group>"; };
-		3AB0ABE9E4BDC755984AD13A /* TransactionsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransactionsView.swift; path = "Kharcha Pani/Views/Transactions/TransactionsView.swift"; sourceTree = "<group>"; };
-		492F3128CAA002EE80FDCEEE /* SettlementEngine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettlementEngine.swift; path = "Kharcha Pani/Models/SettlementEngine.swift"; sourceTree = "<group>"; };
-		52D271D21D6DF96D7A2FBAED /* AnalyticsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnalyticsView.swift; path = "Kharcha Pani/Views/Analytics/AnalyticsView.swift"; sourceTree = "<group>"; };
-		5354B9D32FC765F1C1B10395 /* GoogleService-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "Kharcha Pani/GoogleService-Info.plist"; sourceTree = "<group>"; };
-		588015EB8309C20DD6171303 /* SharedExpense.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SharedExpense.swift; path = "Kharcha Pani/Models/SharedExpense.swift"; sourceTree = "<group>"; };
-		5B0559408569B6DE08F4E317 /* Kharcha_PaniApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Kharcha_PaniApp.swift; path = "Kharcha Pani/Kharcha_PaniApp.swift"; sourceTree = "<group>"; };
-		689914AE9E889FA041EB5016 /* MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = "Kharcha Pani/Views/Navigation/MainTabView.swift"; sourceTree = "<group>"; };
-		728E98DD69073123FA92CC11 /* AddSharedExpenseView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AddSharedExpenseView.swift; path = "Kharcha Pani/Views/Trips/AddSharedExpenseView.swift"; sourceTree = "<group>"; };
-		803E0189C53881244D74F80E /* Budget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Budget.swift; path = "Kharcha Pani/Models/Budget.swift"; sourceTree = "<group>"; };
-		81AD8B0DF6568A8897D1BE12 /* Trip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Trip.swift; path = "Kharcha Pani/Models/Trip.swift"; sourceTree = "<group>"; };
-		8682C6D00B78A6B0832F15D7 /* DashboardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DashboardView.swift; path = "Kharcha Pani/Views/Dashboard/DashboardView.swift"; sourceTree = "<group>"; };
-		8C533F3FC9E2C9103BE4460C /* ExpenseCardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpenseCardView.swift; path = "Kharcha Pani/Components/ExpenseCardView.swift"; sourceTree = "<group>"; };
-		96F358FBCF2E5D89AAB7005C /* AppIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppIntents.swift; path = "Kharcha Pani/Models/AppIntents.swift"; sourceTree = "<group>"; };
-		A411D6663CFB1A68D863DA72 /* Person.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Person.swift; path = "Kharcha Pani/Models/Person.swift"; sourceTree = "<group>"; };
-		B03EDCD7EE877D1ED88C9436 /* Tag.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Tag.swift; path = "Kharcha Pani/Models/Tag.swift"; sourceTree = "<group>"; };
-		D498EC0B2E4B397296F81F2A /* ShareSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ShareSheet.swift; path = "Kharcha Pani/Components/ShareSheet.swift"; sourceTree = "<group>"; };
-		D52C01EA38DCE0AE2540366C /* TransactionRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransactionRowView.swift; path = "Kharcha Pani/Components/TransactionRowView.swift"; sourceTree = "<group>"; };
-		D753E399780BFCC03C675FAD /* BudgetsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BudgetsView.swift; path = "Kharcha Pani/Views/Budgets/BudgetsView.swift"; sourceTree = "<group>"; };
-		E2DE7A4BA7454C90362CCD2C /* TransactionDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransactionDetailView.swift; path = "Kharcha Pani/Views/Transactions/TransactionDetailView.swift"; sourceTree = "<group>"; };
-		E4DEFD746AAE7F104A6B0224 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = "Kharcha Pani/Views/Onboarding/OnboardingView.swift"; sourceTree = "<group>"; };
-		ED156D791C1D7FF010487087 /* Transaction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Transaction.swift; path = "Kharcha Pani/Models/Transaction.swift"; sourceTree = "<group>"; };
-		F36056FF4A386D38870AF6C2 /* TripDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TripDetailView.swift; path = "Kharcha Pani/Views/Trips/TripDetailView.swift"; sourceTree = "<group>"; };
-		FC96C2AAABB446283DC60DBD /* Category.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Category.swift; path = "Kharcha Pani/Models/Category.swift"; sourceTree = "<group>"; };
+		00370C51AF029A8318C6DEB4 /* TripDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripDetailView.swift; sourceTree = "<group>"; };
+		060D6304EF0A43527D6326EF /* CSVExportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVExportManager.swift; sourceTree = "<group>"; };
+		085293AEF5F348176437F270 /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
+		1523C24E270CA1DFA67FFF44 /* AddExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddExpenseView.swift; sourceTree = "<group>"; };
+		1D349325601753820AB65962 /* AddSharedExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSharedExpenseView.swift; sourceTree = "<group>"; };
+		1E5AC4A02BC991BA09A9A1CF /* ExpenseCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseCardView.swift; sourceTree = "<group>"; };
+		2699BE6252EA44EE547D445C /* Kharcha_PaniApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kharcha_PaniApp.swift; sourceTree = "<group>"; };
+		321C1B6FB9BF0F9A98A35712 /* AppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIntents.swift; sourceTree = "<group>"; };
+		3363B95F6857E068A18D30C5 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		47786E67A943708A5D900E9E /* FirebaseSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseSyncManager.swift; sourceTree = "<group>"; };
+		47F58D8CD7A3008778559CCB /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		489F6FE78130BF06951B1365 /* TransactionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionRowView.swift; sourceTree = "<group>"; };
+		502350637DFFFBC278207A75 /* ActionSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionSetupView.swift; sourceTree = "<group>"; };
+		5239D7FDC36E8FAA361001C2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		66D66F4E2C6145D709E14187 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6A4CB87921E443C3F2E41869 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		7BD7FF3186339CE48351C31D /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		7C1A10B797336E09B826FC4C /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsView.swift; sourceTree = "<group>"; };
+		7C5BE6959773E28DE27635DE /* Budget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Budget.swift; sourceTree = "<group>"; };
+		83C1BC6E552031C4A1D3FE16 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8C39DA9D37E9CF85B6AA7598 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		92A4DB06184D478EB9F938BF /* SharedExpense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedExpense.swift; sourceTree = "<group>"; };
+		9462D8543970980399D881D6 /* Kharcha-Pani-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Kharcha-Pani-Info.plist"; sourceTree = "<group>"; };
+		9898FAC366602341877DD56F /* Person.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Person.swift; sourceTree = "<group>"; };
+		9C110D4B6EC7FD4C1F8B97C5 /* Kharcha Pani.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Kharcha Pani.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D515506A85F7AB09CBCF4DF /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B03049999AC11766424CDB1F /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		B2A5E69506B7CA2088441972 /* SettlementEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementEngine.swift; sourceTree = "<group>"; };
+		BA35BCBCD0E0161AA670CEA7 /* TransactionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionDetailView.swift; sourceTree = "<group>"; };
+		E10B3F4B5C48C905DECFB7B7 /* TripsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripsView.swift; sourceTree = "<group>"; };
+		F3E0EBB2BE4815C7213C2F7F /* BudgetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetsView.swift; sourceTree = "<group>"; };
+		FFD64C4A9524CC4EDECE902E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		979C6F04303A04040082B888 /* Exceptions for "Kharcha Pani" folder in "Kharcha Pani" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				"Kharcha-Pani-Info.plist",
-			);
-			target = 970FB2DB30395F11003BE75E /* Kharcha Pani */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		970FB2DE30395F11003BE75E /* Kharcha Pani */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				979C6F04303A04040082B888 /* Exceptions for "Kharcha Pani" folder in "Kharcha Pani" target */,
-			);
-			path = "Kharcha Pani";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		970FB2D930395F11003BE75E /* Frameworks */ = {
+		AE6B6D2B26BBFA68AC1D0F45 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9758CBD1303A044F00880213 /* FirebaseFirestore in Frameworks */,
-				9758CBD3303A045C00880213 /* FirebaseAuth in Frameworks */,
+				65D00B4E18B6CD542465F3FF /* FirebaseFirestore in Frameworks */,
+				8F1193E689E211E595EA361C /* FirebaseAuth in Frameworks */,
+				ECBCCB32F8CE1231AE98C643 /* FirebaseAnalytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1BBFCE778DC481B19ACC5BDC /* Kharcha_Sources */ = {
+		3DB15BFB0C10941D34018A08 /* Kharcha Pani */ = {
 			isa = PBXGroup;
 			children = (
-				5B0559408569B6DE08F4E317 /* Kharcha_PaniApp.swift */,
-				FC96C2AAABB446283DC60DBD /* Category.swift */,
-				803E0189C53881244D74F80E /* Budget.swift */,
-				ED156D791C1D7FF010487087 /* Transaction.swift */,
-				B03EDCD7EE877D1ED88C9436 /* Tag.swift */,
-				D52C01EA38DCE0AE2540366C /* TransactionRowView.swift */,
-				8C533F3FC9E2C9103BE4460C /* ExpenseCardView.swift */,
-				39D0A5F2FD9A29B728462FEF /* SettingsView.swift */,
-				0ECA2CB9320344BAFBC9CC6E /* AddExpenseView.swift */,
-				689914AE9E889FA041EB5016 /* MainTabView.swift */,
-				8682C6D00B78A6B0832F15D7 /* DashboardView.swift */,
-				3AB0ABE9E4BDC755984AD13A /* TransactionsView.swift */,
-				D753E399780BFCC03C675FAD /* BudgetsView.swift */,
-				52D271D21D6DF96D7A2FBAED /* AnalyticsView.swift */,
-				E2DE7A4BA7454C90362CCD2C /* TransactionDetailView.swift */,
-				28122D3A211F479FD132E25A /* CSVExportManager.swift */,
-				D498EC0B2E4B397296F81F2A /* ShareSheet.swift */,
-				E4DEFD746AAE7F104A6B0224 /* OnboardingView.swift */,
-				96F358FBCF2E5D89AAB7005C /* AppIntents.swift */,
-				0C3375590931D09C334513F4 /* ActionSetupView.swift */,
-				588015EB8309C20DD6171303 /* SharedExpense.swift */,
-				A411D6663CFB1A68D863DA72 /* Person.swift */,
-				81AD8B0DF6568A8897D1BE12 /* Trip.swift */,
-				492F3128CAA002EE80FDCEEE /* SettlementEngine.swift */,
-				F36056FF4A386D38870AF6C2 /* TripDetailView.swift */,
-				19AB63656975DC7CD4F20806 /* TripsView.swift */,
-				728E98DD69073123FA92CC11 /* AddSharedExpenseView.swift */,
-				5354B9D32FC765F1C1B10395 /* GoogleService-Info.plist */,
-				10B11BD37F06D3D91BFCACC3 /* FirebaseSyncManager.swift */,
+				83C1BC6E552031C4A1D3FE16 /* Assets.xcassets */,
+				8C39DA9D37E9CF85B6AA7598 /* GoogleService-Info.plist */,
+				2699BE6252EA44EE547D445C /* Kharcha_PaniApp.swift */,
+				CDE4E947F5A3A6D40F2A3A1E /* Components */,
+				F66BF83F45738EAC4DC23315 /* Models */,
+				8448761CA6567218851CFAEA /* Views */,
 			);
-			name = Kharcha_Sources;
+			path = "Kharcha Pani";
 			sourceTree = "<group>";
 		};
-		970FB2D330395F11003BE75E = {
+		3DE8BED64564ED139B51572B /* Transactions */ = {
 			isa = PBXGroup;
 			children = (
-				970FB2DE30395F11003BE75E /* Kharcha Pani */,
-				970FB2DD30395F11003BE75E /* Products */,
-				1BBFCE778DC481B19ACC5BDC /* Kharcha_Sources */,
-				9758CBCF303A044F00880213 /* Frameworks */,
+				BA35BCBCD0E0161AA670CEA7 /* TransactionDetailView.swift */,
+				7C1A10B797336E09B826FC4C /* TransactionsView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		4DE60785F7524EEA0585B9C2 = {
+			isa = PBXGroup;
+			children = (
+				9462D8543970980399D881D6 /* Kharcha-Pani-Info.plist */,
+				3DB15BFB0C10941D34018A08 /* Kharcha Pani */,
+				FD9C4A65CF0E565BBA7510C7 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		970FB2DD30395F11003BE75E /* Products */ = {
+		8448761CA6567218851CFAEA /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				E933D62A614B74118FB72DEA /* Analytics */,
+				DDC5788E21CECADCA074BEF0 /* Budgets */,
+				8B82312298A24B8B45A591D4 /* Dashboard */,
+				9DCF9756E814579523FD4020 /* Expense */,
+				9B5ADB3B9A25EC037057A7A1 /* Navigation */,
+				B70A386C759D29AEFD854824 /* Onboarding */,
+				A16FC0AB598354F499D4CDEA /* Settings */,
+				3DE8BED64564ED139B51572B /* Transactions */,
+				ADC2D336BB8BFB317CF47CA3 /* Trips */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8B82312298A24B8B45A591D4 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				FFD64C4A9524CC4EDECE902E /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		9B5ADB3B9A25EC037057A7A1 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				9D515506A85F7AB09CBCF4DF /* MainTabView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		9DCF9756E814579523FD4020 /* Expense */ = {
+			isa = PBXGroup;
+			children = (
+				1523C24E270CA1DFA67FFF44 /* AddExpenseView.swift */,
+			);
+			path = Expense;
+			sourceTree = "<group>";
+		};
+		A16FC0AB598354F499D4CDEA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				502350637DFFFBC278207A75 /* ActionSetupView.swift */,
+				66D66F4E2C6145D709E14187 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		ADC2D336BB8BFB317CF47CA3 /* Trips */ = {
+			isa = PBXGroup;
+			children = (
+				1D349325601753820AB65962 /* AddSharedExpenseView.swift */,
+				00370C51AF029A8318C6DEB4 /* TripDetailView.swift */,
+				E10B3F4B5C48C905DECFB7B7 /* TripsView.swift */,
+			);
+			path = Trips;
+			sourceTree = "<group>";
+		};
+		B70A386C759D29AEFD854824 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				5239D7FDC36E8FAA361001C2 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		CDE4E947F5A3A6D40F2A3A1E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				1E5AC4A02BC991BA09A9A1CF /* ExpenseCardView.swift */,
+				47F58D8CD7A3008778559CCB /* ShareSheet.swift */,
+				489F6FE78130BF06951B1365 /* TransactionRowView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		DDC5788E21CECADCA074BEF0 /* Budgets */ = {
+			isa = PBXGroup;
+			children = (
+				F3E0EBB2BE4815C7213C2F7F /* BudgetsView.swift */,
+			);
+			path = Budgets;
+			sourceTree = "<group>";
+		};
+		E933D62A614B74118FB72DEA /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				B03049999AC11766424CDB1F /* AnalyticsView.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		F66BF83F45738EAC4DC23315 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				321C1B6FB9BF0F9A98A35712 /* AppIntents.swift */,
+				7C5BE6959773E28DE27635DE /* Budget.swift */,
+				6A4CB87921E443C3F2E41869 /* Category.swift */,
+				060D6304EF0A43527D6326EF /* CSVExportManager.swift */,
+				47786E67A943708A5D900E9E /* FirebaseSyncManager.swift */,
+				9898FAC366602341877DD56F /* Person.swift */,
+				B2A5E69506B7CA2088441972 /* SettlementEngine.swift */,
+				92A4DB06184D478EB9F938BF /* SharedExpense.swift */,
+				085293AEF5F348176437F270 /* Tag.swift */,
+				3363B95F6857E068A18D30C5 /* Transaction.swift */,
+				7BD7FF3186339CE48351C31D /* Trip.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FD9C4A65CF0E565BBA7510C7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C110D4B6EC7FD4C1F8B97C5 /* Kharcha Pani.app */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		9758CBCF303A044F00880213 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		970FB2DB30395F11003BE75E /* Kharcha Pani */ = {
+		18C77DBFFD7C9510F87070DD /* Kharcha Pani */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 970FB2E730395F12003BE75E /* Build configuration list for PBXNativeTarget "Kharcha Pani" */;
+			buildConfigurationList = 88394ED4016D71D271E526E6 /* Build configuration list for PBXNativeTarget "Kharcha Pani" */;
 			buildPhases = (
-				970FB2D830395F11003BE75E /* Sources */,
-				970FB2D930395F11003BE75E /* Frameworks */,
-				970FB2DA30395F11003BE75E /* Resources */,
+				E27347E23E93DFA44A028C7C /* Sources */,
+				AAF25EDF1788138B72C00BEC /* Resources */,
+				AE6B6D2B26BBFA68AC1D0F45 /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				970FB2DE30395F11003BE75E /* Kharcha Pani */,
-			);
 			name = "Kharcha Pani";
+			packageProductDependencies = (
+				C9A0733A6A027507513B3A05 /* FirebaseFirestore */,
+				3B1CB0C5C224CFF6493F5B89 /* FirebaseAuth */,
+				648D53F65DECE03202895268 /* FirebaseAnalytics */,
+			);
 			productName = "Kharcha Pani";
+			productReference = 9C110D4B6EC7FD4C1F8B97C5 /* Kharcha Pani.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		970FB2D430395F11003BE75E /* Project object */ = {
+		FC68E6C0E216D2E031DC0851 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2660;
-				LastUpgradeCheck = 2700;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
-					970FB2DB30395F11003BE75E = {
-						CreatedOnToolsVersion = 26.6;
+					18C77DBFFD7C9510F87070DD = {
+						DevelopmentTeam = CZZD565JF3;
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
-			buildConfigurationList = 970FB2D730395F11003BE75E /* Build configuration list for PBXProject "Kharcha Pani" */;
+			buildConfigurationList = EC1C735406E02816409B7DA2 /* Build configuration list for PBXProject "Kharcha Pani" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 970FB2D330395F11003BE75E;
+			mainGroup = 4DE60785F7524EEA0585B9C2;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				979C6EB3303A02180082B888 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				DEEC1E4C2DFA68796CC91F04 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 970FB2DD30395F11003BE75E /* Products */;
+			productRefGroup = FD9C4A65CF0E565BBA7510C7 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				970FB2DB30395F11003BE75E /* Kharcha Pani */,
+				18C77DBFFD7C9510F87070DD /* Kharcha Pani */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		970FB2DA30395F11003BE75E /* Resources */ = {
+		AAF25EDF1788138B72C00BEC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1218EAEDF9C011F360303F72 /* GoogleService-Info.plist in Resources */,
+				CF9DA7A8A3CC1516EFC96917 /* Assets.xcassets in Resources */,
+				3C49DA6332AD9901FAE66880 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		970FB2D830395F11003BE75E /* Sources */ = {
+		E27347E23E93DFA44A028C7C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D9BB4ED9F774F78E14656B5D /* Category.swift in Sources */,
-				075A637D265C1BE1A8A1DEAA /* Transaction.swift in Sources */,
-				4EBE49F38174DDC28E223541 /* TransactionRowView.swift in Sources */,
-				D0853A69A8E38B2F25E3AB55 /* SettingsView.swift in Sources */,
-				22B8B13EF0089C58AE8A9EE2 /* MainTabView.swift in Sources */,
-				ACABA817992E2D55DE08ADDB /* TransactionsView.swift in Sources */,
-				83B3E2C246D20608651487BD /* AnalyticsView.swift in Sources */,
-				51E0B5DF3DB8764E58F92BF3 /* Kharcha_PaniApp.swift in Sources */,
-				301775AA91F094E0F5B9BF4C /* CSVExportManager.swift in Sources */,
-				D4CFAC63A67EDCCE2E4AFD09 /* Budget.swift in Sources */,
-				215457A126E012F189548B57 /* Tag.swift in Sources */,
-				A41D665E9917BED2D5857E5B /* ExpenseCardView.swift in Sources */,
-				A1EA0D897DE5D1949CB97026 /* ShareSheet.swift in Sources */,
-				B138DB5FE971961B5A2025D4 /* AddExpenseView.swift in Sources */,
-				04B4F0D2F38BF5F3206B4CD6 /* DashboardView.swift in Sources */,
-				689EFDFFB85D558A4A4B599B /* TransactionDetailView.swift in Sources */,
-				94FA93B553CE8D3D0301E43E /* BudgetsView.swift in Sources */,
-				1D96F613F0D9905F52438816 /* OnboardingView.swift in Sources */,
-				4CE6FCEBACD73895D6FAC679 /* AppIntents.swift in Sources */,
-				9D7D27FF94FC23D1FD3E958F /* ActionSetupView.swift in Sources */,
-				EDFA4BE539B12E6D0B9F4E98 /* SharedExpense.swift in Sources */,
-				6A20808EA8838146356E0155 /* Person.swift in Sources */,
-				4C2CCBD7CD4999DFF61A5E6B /* Trip.swift in Sources */,
-				B44253201C56FF873502B722 /* SettlementEngine.swift in Sources */,
-				F96AA0D905134616C1CB6878 /* TripDetailView.swift in Sources */,
-				5880BF43D97787EBF4F8D7CE /* TripsView.swift in Sources */,
-				5B3AB7085A509A5EABAA46BD /* AddSharedExpenseView.swift in Sources */,
-				1542DD21ECC96006E3737C67 /* FirebaseSyncManager.swift in Sources */,
+				23BD83D07F11808697F6C612 /* ActionSetupView.swift in Sources */,
+				4CB1261BF934B33D42CAFDC2 /* AddExpenseView.swift in Sources */,
+				44C590B973C3AC24B4567908 /* AddSharedExpenseView.swift in Sources */,
+				4913BFA1E843505B4412F40B /* AnalyticsView.swift in Sources */,
+				00D6F216D6E93BC5327F6F9E /* AppIntents.swift in Sources */,
+				77CFA191BBC46943B78461ED /* Budget.swift in Sources */,
+				0ECB0B8B9CFE1DBDAFB0C811 /* BudgetsView.swift in Sources */,
+				CEAA5AFEA07EE25BC87F77B0 /* CSVExportManager.swift in Sources */,
+				57B1B7DE176AD582ABAE2D46 /* Category.swift in Sources */,
+				13224FD4AACD569025E9178B /* DashboardView.swift in Sources */,
+				5FD3D7A218529789B629945D /* ExpenseCardView.swift in Sources */,
+				6F988E732C7243016BCAD31E /* FirebaseSyncManager.swift in Sources */,
+				70ABC747A4AA59E29C0BBFB2 /* Kharcha_PaniApp.swift in Sources */,
+				69AD13B37BB88C86AD610D9F /* MainTabView.swift in Sources */,
+				D7F70146AA5E4371A9B931A8 /* OnboardingView.swift in Sources */,
+				A0064D2BFC3BD2FD652E6ADB /* Person.swift in Sources */,
+				FCB791B0028ADB68DF7387CD /* SettingsView.swift in Sources */,
+				6CD4735A4A2F8E73926BB785 /* SettlementEngine.swift in Sources */,
+				FA38E707E829A6BB16294D9A /* ShareSheet.swift in Sources */,
+				0BE54BDDEA182B46BB17C28F /* SharedExpense.swift in Sources */,
+				FEB0F67B44F955761F7BDD38 /* Tag.swift in Sources */,
+				21A4D8C9E53A080B4BFBAC21 /* Transaction.swift in Sources */,
+				066F112AA89543B10F7C4250 /* TransactionDetailView.swift in Sources */,
+				C1549C125373B9D4AE00948E /* TransactionRowView.swift in Sources */,
+				FC9D133ADA99FD5B2DED17F4 /* TransactionsView.swift in Sources */,
+				01CADD001557EE5049CCA548 /* Trip.swift in Sources */,
+				BBE55AB699D44F3F7EF75481 /* TripDetailView.swift in Sources */,
+				C569A1D343C9EF3BDB96D29D /* TripsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		970FB2E530395F12003BE75E /* Debug */ = {
+		09264E88F609935E832F01A1 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -309,19 +388,91 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				DEAD_CODE_STRIPPING = YES;
-				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2665534884CE301607BD3888 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = CZZD565JF3;
+				INFOPLIST_FILE = "Kharcha-Pani-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Kunal.Kharcha-Pani";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C9A998CA11C64A947B9D2073 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
 					"$(inherited)",
+					"DEBUG=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -329,210 +480,88 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
-		970FB2E630395F12003BE75E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEAD_CODE_STRIPPING = YES;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = CZZD565JF3;
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_COMPILATION_MODE = wholemodule;
-			};
-			name = Release;
-		};
-		970FB2E830395F12003BE75E /* Debug */ = {
+		CF012128707A3CA2AB4D1FFE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = CZZD565JF3;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Kharcha-Pani-Info.plist";
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
-				MARKETING_VERSION = 1.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Kunal.Kharcha-Pani";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.5;
-			};
-			name = Debug;
-		};
-		970FB2E930395F12003BE75E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = CZZD565JF3;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Kharcha-Pani-Info.plist";
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Kunal.Kharcha-Pani";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.5;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		970FB2D730395F11003BE75E /* Build configuration list for PBXProject "Kharcha Pani" */ = {
+		88394ED4016D71D271E526E6 /* Build configuration list for PBXNativeTarget "Kharcha Pani" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				970FB2E530395F12003BE75E /* Debug */,
-				970FB2E630395F12003BE75E /* Release */,
+				2665534884CE301607BD3888 /* Debug */,
+				CF012128707A3CA2AB4D1FFE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		970FB2E730395F12003BE75E /* Build configuration list for PBXNativeTarget "Kharcha Pani" */ = {
+		EC1C735406E02816409B7DA2 /* Build configuration list for PBXProject "Kharcha Pani" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				970FB2E830395F12003BE75E /* Debug */,
-				970FB2E930395F12003BE75E /* Release */,
+				C9A998CA11C64A947B9D2073 /* Debug */,
+				09264E88F609935E832F01A1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		979C6EB3303A02180082B888 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+		DEEC1E4C2DFA68796CC91F04 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 12.18.0;
+				minimumVersion = 10.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9758CBD0303A044F00880213 /* FirebaseFirestore */ = {
+		3B1CB0C5C224CFF6493F5B89 /* FirebaseAuth */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 979C6EB3303A02180082B888 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseFirestore;
-		};
-		9758CBD2303A045C00880213 /* FirebaseAuth */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 979C6EB3303A02180082B888 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = DEEC1E4C2DFA68796CC91F04 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAuth;
+		};
+		648D53F65DECE03202895268 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DEEC1E4C2DFA68796CC91F04 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		C9A0733A6A027507513B3A05 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DEEC1E4C2DFA68796CC91F04 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 970FB2D430395F11003BE75E /* Project object */;
+	rootObject = FC68E6C0E216D2E031DC0851 /* Project object */;
 }

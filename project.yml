@@ -1,0 +1,35 @@
+name: Kharcha Pani
+options:
+  bundleIdPrefix: com.Kunal
+  developmentLanguage: en
+
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 10.0.0
+
+targets:
+  Kharcha Pani:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.5"
+    sources: 
+      - path: Kharcha Pani
+      - path: Kharcha-Pani-Info.plist
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.Kunal.Kharcha-Pani
+      DEVELOPMENT_TEAM: CZZD565JF3
+      CODE_SIGN_STYLE: Automatic
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: Kharcha-Pani-Info.plist
+      properties:
+        INIntentsSupported: [Intent]
+    dependencies:
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseAnalytics
