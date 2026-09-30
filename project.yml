@@ -15,7 +15,6 @@ targets:
     deploymentTarget: "26.5"
     sources: 
       - path: Kharcha Pani
-      - path: Kharcha-Pani-Info.plist
     settings:
       PRODUCT_BUNDLE_IDENTIFIER: com.Kunal.Kharcha-Pani
       DEVELOPMENT_TEAM: CZZD565JF3

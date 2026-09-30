@@ -65,9 +65,8 @@
 		83C1BC6E552031C4A1D3FE16 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8C39DA9D37E9CF85B6AA7598 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		92A4DB06184D478EB9F938BF /* SharedExpense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedExpense.swift; sourceTree = "<group>"; };
-		9462D8543970980399D881D6 /* Kharcha-Pani-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Kharcha-Pani-Info.plist"; sourceTree = "<group>"; };
 		9898FAC366602341877DD56F /* Person.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Person.swift; sourceTree = "<group>"; };
-		9C110D4B6EC7FD4C1F8B97C5 /* Kharcha Pani.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Kharcha Pani.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C110D4B6EC7FD4C1F8B97C5 /* Kharcha Pani.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Kharcha Pani.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D515506A85F7AB09CBCF4DF /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		B03049999AC11766424CDB1F /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
 		B2A5E69506B7CA2088441972 /* SettlementEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementEngine.swift; sourceTree = "<group>"; };
@@ -116,7 +115,6 @@
 		4DE60785F7524EEA0585B9C2 = {
 			isa = PBXGroup;
 			children = (
-				9462D8543970980399D881D6 /* Kharcha-Pani-Info.plist */,
 				3DB15BFB0C10941D34018A08 /* Kharcha Pani */,
 				FD9C4A65CF0E565BBA7510C7 /* Products */,
 			);
@@ -418,7 +416,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = CZZD565JF3;
 				INFOPLIST_FILE = "Kharcha-Pani-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -500,7 +498,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = CZZD565JF3;
 				INFOPLIST_FILE = "Kharcha-Pani-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
