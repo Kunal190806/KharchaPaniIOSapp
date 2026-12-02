@@ -44,7 +44,7 @@ class SettlementEngine {
             }
         }
         
-        // 2. Separate into debtors and creditors
+        //  2. Separate into debtors and creditors
         var debtors: [(Person, Double)] = []
         var creditors: [(Person, Double)] = []
         
